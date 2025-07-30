@@ -1,19 +1,29 @@
 {
   "push_settings": {
     "personal_wechat": {
-      "enabled": true,
+      "enabled": false,
       "description": "个人微信推送（Server酱、钉钉、飞书）"
     },
     "enterprise_wechat": {
-      "enabled": false,
+      "enabled": true,
       "description": "企业微信群推送"
     }
+  },
+  "contest_filter": {
+    "filter_by_days": true,
+    "days_range": 3,
+    "description": "比赛时间筛选设置"
   },
   "instructions": [
     "推送配置说明：",
     "1. personal_wechat.enabled = true: 启用个人微信推送",
     "2. enterprise_wechat.enabled = true: 启用企业微信群推送",
     "3. 两者都可以同时启用，实现双重推送",
-    "4. 默认只启用个人微信推送"
+    "4. 默认只启用个人微信推送",
+    "",
+    "比赛筛选配置说明：",
+    "5. contest_filter.filter_by_days = true: 启用时间筛选，只推送指定天数内的比赛",
+    "6. contest_filter.filter_by_days = false: 推送所有爬取到的比赛信息",
+    "7. contest_filter.days_range = 3: 筛选最近3天内的比赛（可自定义天数）"
   ]
 }

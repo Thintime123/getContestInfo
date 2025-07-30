@@ -1,12 +1,12 @@
 {
-  "last_run": "2025-07-30 18:00:08",
+  "last_run": "2025-07-30 21:42:33",
   "success": true,
-  "total_contests": 15,
+  "total_contests": 6,
   "platforms_status": {
-    "Codeforces": 3,
-    "AtCoder": 3,
-    "牛客网": 3,
-    "洛谷": 3,
-    "HDU OJ": 3
+    "Codeforces": 2,
+    "AtCoder": 2,
+    "牛客网": 1,
+    "洛谷": 0,
+    "HDU OJ": 1
   }
 }

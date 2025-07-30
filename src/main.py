@@ -18,6 +18,7 @@ try:
     from crawlers import hdu
     from crawlers import atcoder
     from crawlers import nowcoder
+    from utils import contest_filter
 except ImportError as e:
     print(f"导入模块失败: {e}")
     exit(1)
@@ -205,6 +206,20 @@ def collect_all_contests():
     for platform_name, get_func in platforms:
         contests = get_platform_contests(platform_name, get_func, max_contests=3)
         
+        # 应用时间筛选
+        if contests:
+            # 创建平台映射关系用于筛选
+            platform_key_map = {
+                'Codeforces': 'codeforces',
+                'AtCoder': 'atcoder', 
+                '牛客网': 'nowcoder',
+                '洛谷': 'luogu',
+                'HDU OJ': 'hdu'
+            }
+            
+            platform_key = platform_key_map.get(platform_name, platform_name.lower())
+            contests = contest_filter.filter_contests_by_time(contests, platform_name)
+        
         if contests:
             all_contests['platforms'][platform_name] = {
                 'count': len(contests),
@@ -366,9 +381,9 @@ def create_wechat_message(data):
         str: 格式化的消息文本
     """
     if data['total_contests'] == 0:
-        return "📢 【比赛提醒】\n🕒 今日暂无即将开始的编程比赛"
+        return f"📢 【比赛提醒】\n🕒 今日暂无即将开始的编程比赛\n\n{contest_filter.get_filter_status_message()}"
     
-    message = f"📢 【比赛提醒】\n🕒 更新时间: {data['update_time']}\n🏆 共找到 {data['total_contests']} 场即将开始的比赛\n\n"
+    message = f"📢 【比赛提醒】\n🕒 更新时间: {data['update_time']}\n🏆 共找到 {data['total_contests']} 场即将开始的比赛\n{contest_filter.get_filter_status_message()}\n\n"
     
     # 按指定顺序推送平台信息（只推送有比赛的平台）
     platform_order = ['Codeforces', 'AtCoder', '牛客网', '洛谷', 'HDU OJ']
