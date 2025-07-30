@@ -1,0 +1,12 @@
+{
+  "last_run": "2025-07-30 18:00:08",
+  "success": true,
+  "total_contests": 15,
+  "platforms_status": {
+    "Codeforces": 3,
+    "AtCoder": 3,
+    "牛客网": 3,
+    "洛谷": 3,
+    "HDU OJ": 3
+  }
+}
