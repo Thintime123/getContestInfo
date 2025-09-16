@@ -1,9 +1,9 @@
 {
-  "last_run": "2025-07-30 21:42:33",
+  "last_run": "2025-08-16 18:00:42",
   "success": true,
-  "total_contests": 6,
+  "total_contests": 4,
   "platforms_status": {
-    "Codeforces": 2,
+    "Codeforces": 0,
     "AtCoder": 2,
     "牛客网": 1,
     "洛谷": 0,

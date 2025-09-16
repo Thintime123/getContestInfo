@@ -1,34 +1,25 @@
 📢 【比赛提醒】
-🕒 更新时间: 2025-07-30 21:42:25
-🏆 共找到 6 场即将开始的比赛
+🕒 更新时间: 2025-08-16 18:00:00
+🏆 共找到 4 场即将开始的比赛
 📅 当前推送设置: 最近 3 天内的比赛
 
-🔥 Codeforces (2场):
-  • Codeforces Round 1040 (Div. 1)
-    ⏰ 2025-07-31 22:35:00 至 2025-08-01 01:35:00
-    🔗 https://codeforces.com/contest/2129
-
-  • Codeforces Round 1040 (Div. 2)
-    ⏰ 2025-07-31 22:35:00 至 2025-08-01 01:35:00
-    🔗 https://codeforces.com/contest/2130
-
 🔥 AtCoder (2场):
-  • THIRD Programming Contest 2025 Summer（AtCoder Heuristic Contest 051）
-    ⏰ 2025-08-01 19:00:00 至 2025-08-11 19:00:00
-    🔗 https://atcoder.jp/contests/ahc051
+  • AtCoder Beginner Contest 419
+    ⏰ 2025-08-16 21:00:00 至 2025-08-16 22:40:00
+    🔗 https://atcoder.jp/contests/abc419
 
-  • AtCoder Beginner Contest 417
-    ⏰ 2025-08-02 21:00:00 至 2025-08-02 22:40:00
-    🔗 https://atcoder.jp/contests/abc417
+  • AtCoder Regular Contest 204 (Div. 1)
+    ⏰ 2025-08-17 21:00:00 至 2025-08-17 23:30:00
+    🔗 https://atcoder.jp/contests/arc204
 
 🔥 牛客网 (1场):
-  • 2025牛客暑期多校训练营6
-    ⏰ 2025-07-31 12:00 至 2025-07-31 17:00
-    🔗 https://ac.nowcoder.com/acm/contest/108303
+  • 牛客周赛 Round 105
+    ⏰ 2025-08-17 19:00 至 2025-08-17 21:00
+    🔗 https://ac.nowcoder.com/acm/contest/115861
 
 🔥 HDU OJ (1场):
-  • 2025“钉耙编程”中国大学生算法设计暑期联赛（5）
-    ⏰ 2025-08-01 12:00:00 至 时间待定
-    🔗 https://acm.hdu.edu.cn/contest/problems?cid=1176
+  • 2025“钉耙编程”中国大学生算法设计暑期联赛（10）
+    ⏰ 2025-08-18 12:00:00 至 时间待定
+    🔗 https://acm.hdu.edu.cn/contest/problems?cid=1181
 
 💪 祝大家比赛顺利！

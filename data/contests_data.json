@@ -1,46 +1,29 @@
 {
-  "update_time": "2025-07-30 21:42:25",
+  "update_time": "2025-08-16 18:00:00",
   "platforms": {
     "Codeforces": {
-      "count": 2,
-      "contests": [
-        {
-          "name": "Codeforces Round 1040 (Div. 1)",
-          "contest_time": "2025-07-31 22:35:00 至 2025-08-01 01:35:00",
-          "status": "即将开始",
-          "contest_url": "https://codeforces.com/contest/2129",
-          "start_time_timestamp": 1753972500,
-          "platform": "Codeforces"
-        },
-        {
-          "name": "Codeforces Round 1040 (Div. 2)",
-          "contest_time": "2025-07-31 22:35:00 至 2025-08-01 01:35:00",
-          "status": "即将开始",
-          "contest_url": "https://codeforces.com/contest/2130",
-          "start_time_timestamp": 1753972500,
-          "platform": "Codeforces"
-        }
-      ]
+      "count": 0,
+      "contests": []
     },
     "AtCoder": {
       "count": 2,
       "contests": [
         {
-          "name": "THIRD Programming Contest 2025 Summer（AtCoder Heuristic Contest 051）",
-          "start_time": "2025-08-01 19:00:00+0900",
-          "duration": "240:00",
+          "name": "AtCoder Beginner Contest 419",
+          "start_time": "2025-08-16 21:00:00+0900",
+          "duration": "01:40",
           "status": "即将开始",
-          "contest_url": "https://atcoder.jp/contests/ahc051",
-          "end_time": "2025-08-11 19:00:00",
+          "contest_url": "https://atcoder.jp/contests/abc419",
+          "end_time": "2025-08-16 22:40:00",
           "platform": "AtCoder"
         },
         {
-          "name": "AtCoder Beginner Contest 417",
-          "start_time": "2025-08-02 21:00:00+0900",
-          "duration": "01:40",
+          "name": "AtCoder Regular Contest 204 (Div. 1)",
+          "start_time": "2025-08-17 21:00:00+0900",
+          "duration": "02:30",
           "status": "即将开始",
-          "contest_url": "https://atcoder.jp/contests/abc417",
-          "end_time": "2025-08-02 22:40:00",
+          "contest_url": "https://atcoder.jp/contests/arc204",
+          "end_time": "2025-08-17 23:30:00",
           "platform": "AtCoder"
         }
       ]
@@ -49,10 +32,10 @@
       "count": 1,
       "contests": [
         {
-          "name": "2025牛客暑期多校训练营6",
-          "contest_time": "2025-07-31 12:00 至 2025-07-31 17:00",
+          "name": "牛客周赛 Round 105",
+          "contest_time": "2025-08-17 19:00 至 2025-08-17 21:00",
           "status": "即将开始",
-          "contest_url": "https://ac.nowcoder.com/acm/contest/108303",
+          "contest_url": "https://ac.nowcoder.com/acm/contest/115861",
           "platform": "牛客网"
         }
       ]
@@ -65,61 +48,47 @@
       "count": 1,
       "contests": [
         {
-          "id": "1176",
-          "name": "2025“钉耙编程”中国大学生算法设计暑期联赛（5）",
-          "start_time": "2025-08-01 12:00:00",
+          "id": "1181",
+          "name": "2025“钉耙编程”中国大学生算法设计暑期联赛（10）",
+          "start_time": "2025-08-18 12:00:00",
           "type": "Private",
           "status": "Pending",
           "register_url": "Unknown",
-          "contest_url": "https://acm.hdu.edu.cn/contest/problems?cid=1176",
+          "contest_url": "https://acm.hdu.edu.cn/contest/problems?cid=1181",
           "platform": "HDU OJ"
         }
       ]
     }
   },
-  "total_contests": 6,
+  "total_contests": 4,
   "summary": [
     {
+      "platform": "AtCoder",
+      "name": "AtCoder Beginner Contest 419",
+      "contest_time": "2025-08-16 21:00:00 至 2025-08-16 22:40:00",
+      "status": "即将开始",
+      "contest_url": "https://atcoder.jp/contests/abc419"
+    },
+    {
       "platform": "牛客网",
-      "name": "2025牛客暑期多校训练营6",
-      "contest_time": "2025-07-31 12:00 至 2025-07-31 17:00",
+      "name": "牛客周赛 Round 105",
+      "contest_time": "2025-08-17 19:00 至 2025-08-17 21:00",
       "status": "即将开始",
-      "contest_url": "https://ac.nowcoder.com/acm/contest/108303"
+      "contest_url": "https://ac.nowcoder.com/acm/contest/115861"
     },
     {
-      "platform": "Codeforces",
-      "name": "Codeforces Round 1040 (Div. 1)",
-      "contest_time": "2025-07-31 22:35:00 至 2025-08-01 01:35:00",
+      "platform": "AtCoder",
+      "name": "AtCoder Regular Contest 204 (Div. 1)",
+      "contest_time": "2025-08-17 21:00:00 至 2025-08-17 23:30:00",
       "status": "即将开始",
-      "contest_url": "https://codeforces.com/contest/2129"
-    },
-    {
-      "platform": "Codeforces",
-      "name": "Codeforces Round 1040 (Div. 2)",
-      "contest_time": "2025-07-31 22:35:00 至 2025-08-01 01:35:00",
-      "status": "即将开始",
-      "contest_url": "https://codeforces.com/contest/2130"
+      "contest_url": "https://atcoder.jp/contests/arc204"
     },
     {
       "platform": "HDU OJ",
-      "name": "2025“钉耙编程”中国大学生算法设计暑期联赛（5）",
-      "contest_time": "2025-08-01 12:00:00 至 时间待定",
+      "name": "2025“钉耙编程”中国大学生算法设计暑期联赛（10）",
+      "contest_time": "2025-08-18 12:00:00 至 时间待定",
       "status": "Pending",
-      "contest_url": "https://acm.hdu.edu.cn/contest/problems?cid=1176"
-    },
-    {
-      "platform": "AtCoder",
-      "name": "THIRD Programming Contest 2025 Summer（AtCoder Heuristic Contest 051）",
-      "contest_time": "2025-08-01 19:00:00 至 2025-08-11 19:00:00",
-      "status": "即将开始",
-      "contest_url": "https://atcoder.jp/contests/ahc051"
-    },
-    {
-      "platform": "AtCoder",
-      "name": "AtCoder Beginner Contest 417",
-      "contest_time": "2025-08-02 21:00:00 至 2025-08-02 22:40:00",
-      "status": "即将开始",
-      "contest_url": "https://atcoder.jp/contests/abc417"
+      "contest_url": "https://acm.hdu.edu.cn/contest/problems?cid=1181"
     }
   ]
 }

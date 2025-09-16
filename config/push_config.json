@@ -1,11 +1,11 @@
 {
   "push_settings": {
     "personal_wechat": {
-      "enabled": false,
+      "enabled": true,
       "description": "个人微信推送（Server酱、钉钉、飞书）"
     },
     "enterprise_wechat": {
-      "enabled": true,
+      "enabled": false,
       "description": "企业微信群推送"
     }
   },
